@@ -2,9 +2,9 @@
 
 <br>
 
-<h3>❝✨ 밤늦은 산책을 하고 싶은 기분입니다❞</h3>
+<h3>❝☀️ 햇살 좋은 아침, 에너지가 충전되는 기분이에요❞</h3>
 
-<sub>03:00 AM • Seoul 🌙 • by CrowRish</sub>
+<sub>09:00 AM • Seoul ☀️ • by CrowRish</sub>
 
 <br>
 
