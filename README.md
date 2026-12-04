@@ -2,9 +2,9 @@
 
 <br>
 
-<h3>❝☀️ 따스한 햇빛 아래서 여유로운 오후를 보내고 있어요❞</h3>
+<h3>❝💤 모두가 꿈꾸는 시간, 혼자만의 여유를 즐기고 있어요❞</h3>
 
-<sub>04:00 PM • Seoul 🌤️ • by CrowRish</sub>
+<sub>01:00 AM • Seoul ☁️ • by CrowRish</sub>
 
 <br>
 
