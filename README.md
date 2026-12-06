@@ -2,9 +2,9 @@
 
 <br>
 
-<h3>❝🌦️ 촉촉한 저녁, 하루의 피로가 씻겨나가는 기분이에요❞</h3>
+<h3>❝🌱 새로운 하루, 뭔가 좋은 일이 생길 것 같은 기분이에요❞</h3>
 
-<sub>09:00 PM • Seoul 🌦️ • by CrowRish</sub>
+<sub>06:00 AM • Seoul 🌦️ • by CrowRish</sub>
 
 <br>
 
