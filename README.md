@@ -2,9 +2,9 @@
 
 <br>
 
-<h3>❝☀️ 커피 한 잔과 함께 시작하는 상쾌한 아침입니다❞</h3>
+<h3>❝🌿 산책하고 싶어지는 따뜻한 오후네요❞</h3>
 
-<sub>09:00 AM • Seoul ☁️ • by CrowRish</sub>
+<sub>04:00 PM • Seoul 🌦️ • by CrowRish</sub>
 
 <br>
 
